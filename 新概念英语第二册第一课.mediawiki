@@ -1,22 +1,22 @@
 _TOC_
 
-# 生词和短语
+=生词和短语=
 
-+ private　　adj. 私人的
-+ angry　　adj. 生气的
-+ conversation　　n. 谈话
-+ angrily　　adv. 生气地
-+ theatre　　n. 剧场，戏院
-+ attention　　n. 注意
-+ seat　　n. 座位
-+ bear(bore, borne)　　 v. 容忍
-+ play　　n. 戏
-+ business　　n. 事
-+ loudly　　adv. 大声地　　
-+ rudely　　adv. 无礼地，粗鲁地
+* private　　adj. 私人的
+* angry　　adj. 生气的
+* conversation　　n. 谈话
+* angrily　　adv. 生气地
+* theatre　　n. 剧场，戏院
+* attention　　n. 注意
+* seat　　n. 座位
+* bear(bore, borne)　　 v. 容忍
+* play　　n. 戏
+* business　　n. 事
+* loudly　　adv. 大声地　　
+* rudely　　adv. 无礼地，粗鲁地
 
-# 语法课堂
-## 一般过去时 (The simple past tense)
+=语法课堂=
+==一般过去时 (The simple past tense)==
 
 一般过去时通常表示过去发生的而现在已经结束的事件、动作或情况。它通常指动作何时发生，而不指动作持续多久。因此，过去时与表明事情何时发生的状语连用是非常重要的。
 
@@ -27,7 +27,7 @@ _TOC_
 
 
 
-## 简单陈述句的语序
+==简单陈述句的语序==
 
 英文陈述句的语序基本和中文一致，例如“我爱你”对应的就是 "I love you" 。但是这里有两个常见问题要注意，其一是类似于 "last night" 这种时间状语等是可以放到句子后面的（当然也可以像中文意向放到前面），其二是类似 "quietly" 这样的副词要放到动词后面而非前面。请揣摩一下下面两个例句中英文的差异。
 > Lucy went to the theatre last night.　　
